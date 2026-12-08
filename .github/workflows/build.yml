@@ -129,8 +129,8 @@ jobs:
       - name: Stamp version
         run: |
           sed -i "s/^version\/code=.*/version\/code=${{ github.run_number }}/" export_presets.cfg
-          sed -i "s/^version\/name=.*/version\/name=\"1.0.${{ github.run_number }}\"/" export_presets.cfg
-          sed -i "s/^config\/version=.*/config\/version=\"1.0.${{ github.run_number }}\"/" project.godot
+          sed -i "s/^version\/name=.*/version\/name=\"2.0\"/" export_presets.cfg
+          sed -i "s/^config\/version=.*/config\/version=\"2.0\"/" project.godot
 
       - name: Real AdMob IDs (from secrets)
         # Without these secrets the builds keep Google's TEST ad units, which is
@@ -189,16 +189,16 @@ jobs:
         # Also writes ./stubs: the old theramlakhan.com/single-shot/ addresses, redirecting.
         env:
           STUDIO_DEPLOY_KEY: ${{ secrets.STUDIO_DEPLOY_KEY }}
-        run: curl -fsSL https://raw.githubusercontent.com/ramlakhanmadheshiya/BrainnovaStudio/main/tools/ship.sh | bash -s -- single-shot "1.0.${{ github.run_number }}"
+        run: curl -fsSL https://raw.githubusercontent.com/ramlakhanmadheshiya/BrainnovaStudio/main/tools/ship.sh | bash -s -- single-shot "2.0"
 
       - name: Publish APK as a GitHub release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          tag="v1.0.${{ github.run_number }}"
+          tag="v2.0.${{ github.run_number }}"
           gh release create "$tag" build/android/single-shot.apk \
-            --title "Single Shot $tag" \
-            --notes "Android build of ${GITHUB_SHA::7}. Install: download single-shot.apk on your phone and open it." \
+            --title "Single Shot 2.0 ($tag)" \
+            --notes "Android build 2.0 (${GITHUB_SHA::7}). Install: download single-shot.apk on your phone and open it." \
             --latest
 
       - name: Upload APK artifact

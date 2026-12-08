@@ -35,7 +35,7 @@ Every chapter has 40 rooms. They start gentle and grow harder, with the number o
 CALM BY DESIGN
 • Just one short ad every 10 levels, and none mid-level
 • Optional videos only when you choose them
-• Three free hints a day, and a hint shows the exact path
+• Five free hints a day, and a hint shows the exact path
 • Progress stays on your device, with no account to make
 
 SHARE YOUR SHOTS
@@ -53,8 +53,8 @@ Purchases are made through Google Play and can't be refunded or undone.
 ## Contact details
 
 - Email: support@theramlakhan.com
-- Website: https://theramlakhan.com/single-shot/
-- Privacy policy: https://theramlakhan.com/single-shot/privacy/
+- Website: https://theramlakhan.com/BrainnovaStudio/games/single-shot/
+- Privacy policy: https://theramlakhan.com/BrainnovaStudio/games/single-shot/privacy/
 
 ## Graphics
 
